@@ -15,6 +15,8 @@ public class Principal {
 		for (int i = 0; i <= nombreArr.length; i++) {
 
 		}
+		
+		System.out.println("Hola mundo");
 
 		// Coleccion de objetos
 		Alumnos alumno = new Alumnos(3252354, "Eduardo Trujillo", 24, 'M');
