@@ -17,6 +17,8 @@ public class Principal {
 		}
 		
 		System.out.println("Hola mundo");
+		
+		System.out.println("Ten un excelente incio de semana");
 
 		// Coleccion de objetos
 		Alumnos alumno = new Alumnos(3252354, "Eduardo Trujillo", 24, 'M');
